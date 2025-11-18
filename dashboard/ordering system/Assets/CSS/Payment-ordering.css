@@ -1,0 +1,454 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bigshot+One&family=Poppins&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+    background-color: green;
+    padding: 5px 20px 5px 5px;
+
+    width: 100%;
+    height: 15vh;
+}
+
+.header .header1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    
+}
+.header .header1 h1{
+  font-family: "Bigshot One", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+    
+}
+.header .header1 a{
+    cursor: pointer;
+    width: 14%;
+    padding: 5px 15px;
+    height: 60px;
+    background-color: white;
+    font-size: 20px;
+
+    display: flex;
+    align-items: center;
+    
+    border-radius: 7px;
+    border: 2px solid black;
+    
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.header .header2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+    width: 25%;
+    height: 60px;
+    border-radius: 7px;
+    border: 2px solid black;
+}
+.header .header2 #time{
+    font-size: 23px;
+}
+
+.main{
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: antiquewhite;
+    padding: 20px;
+
+}
+.main .main1{
+    width: 65vw;
+    height: 80vh;
+}
+.main .main1 .main1-sum{
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    gap: 10px;
+    padding: 10px 0px 0px;
+}
+.main .main1 .main1-sum .section1{
+  display: flex;
+  justify-content: right;
+  gap: 5px;
+  font-size: 30px;
+
+  align-items: center;
+}
+.main .main1 .main1-sum .section1 input{
+  width: 7%;
+  height: 40px;
+  font-size: 25px;
+  
+  display: flex;
+  padding: 2px 5px 2px 10px;
+
+  border-radius: 4px;
+}
+.main .main1 .main1-sum .section4{
+  display: flex;
+  justify-content: right;
+  padding-right: 3px;
+  font-size: 25px;
+}
+.main .main1 .main1-sum .section4 del{
+  color: red;
+}
+.main .main1 .main1-sum .section3{
+  display: flex;
+  justify-content: right;
+  flex-direction: row;
+  width: 100%;
+  align-items: center;
+}
+.main .main1 .main1-sum .section3 p{
+    font-size: 35px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    padding-right: 5px;
+}
+.main .main1 .main1-sum .section3 input{
+    height: 50px;
+    width: 25%;
+    border-radius: 9px;
+    padding: 0px 0px 0px 10px;
+    font-size: 35px;
+}
+
+.main .main1 fieldset{
+    height: 64vh;
+    overflow: auto;
+    
+
+    border-radius: 10px;
+}
+
+.main .main1 fieldset legend{
+    font-size: 40px;
+    font-weight: bold;
+}
+.pinipindot-na-action {
+    display: flex;
+    justify-content: center;
+  }
+  .noplaceorder {
+    width: 100%;
+    font-size: 20px;
+    padding: 3px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+  }
+  .pinipindot-na-action button{
+    border: 2px solid rgb(148, 144, 140);
+
+    display: absolute;
+
+  }
+  .pinipindot-na-action button:hover{
+    border: 2px solid rgb(246, 6, 6);
+
+    display: absolute;
+
+  }
+  .pinipindot-na-action  .fa-solid.fa-trash {
+    color: silver;
+    font-size: 25px;
+    background-color: antiquewhite;
+    padding: 5px;
+
+  }
+  .pinipindot-na-action  .fa-solid.fa-trash:hover {
+    color: red;
+    border: none;
+    
+  }
+
+  table tr th, td{
+    padding: 5px;
+  }
+  table tr:hover{
+    background-color: #abecb0;
+    border-radius: 8px;
+  }
+  table{
+    border-collapse: collapse;
+
+    width: 98%;
+
+    border-radius: 8px;
+
+    margin: auto;
+    
+  }
+  table tr:nth-child(1){
+    border: 2px solid black;
+  }
+  table th:nth-child(1){
+    border: 2px solid black;
+  }
+  table th:nth-child(2){
+    border: 2px solid black;
+  }
+  table th:nth-child(3){
+    border: 2px solid black;
+  }
+  table th:nth-child(4){
+    border: 2px solid black;
+  }
+  table th:nth-child(5){
+    border: 2px solid black;
+  }
+  table th:nth-child(6){
+    border: 2px solid black;
+  }
+  table td{
+    font-size: 30px;
+  }
+  
+
+  .main .main2{
+    width: 32vw;
+    height: 80vh;
+  }
+  .main .main2 fieldset{
+    height: 80vh;
+    overflow: auto;
+    border-radius: 10px;
+  }
+  /* .main .main1 fieldset::-webkit-scrollbar {
+  display: none;
+  
+} */
+  .main .main2 fieldset::-webkit-scrollbar{
+    display: none;
+  }
+  .main .main2 fieldset legend{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.main2 .voucherSec{
+  font-size: 40px;
+  padding: 5px 0px 5px 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.main2 .voucherSec input{
+  width: 50%;
+  height: 3rem;
+
+  font-size: 25px;
+  padding: 5px 5px 5px 10px;
+  border-radius: 7px;
+}
+.main2 .voucherSec input:focus{
+  border-color: #3b5998;
+    box-shadow: 0 0 10px rgba(59, 89, 152, 0.5);
+}
+.main2 .voucherSec button{
+  width: 19%;
+  height: 3rem;
+  border-radius: 7px;
+  font-size: 20px;
+  background-color: lightblue;
+  cursor: pointer;
+}
+.main2 .modepay{
+  font-size: 30px;
+  padding-left: 10px;
+
+}
+.main2 .modepay label{
+  display: flex;
+  justify-content: left;
+}
+.main2 .modepay label:nth-child(1){
+  font-size: 35px;
+  font-weight: 600;
+}
+.main2 .modepay{
+  display: flex;
+  flex-direction: column;
+}
+.main2 .modepay .modepay1{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.main2 .modepay .modepay1 .modepay2 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin: 5px;
+  gap: 4px;
+  justify-content: center;
+}
+.main2 .modepay .modepay1 .modepay3 {
+  width: 100%;
+  display: flex;
+  margin: 5px;
+  gap: 4px;
+  justify-content: center;
+}
+.main2 .otherOpt{
+  font-size: 40px;
+
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+  background-color: rgb(250, 202, 144);
+}
+.cdeliver{
+  position: block;
+  max-height: 0px;  
+  overflow: hidden;
+  transition: max-height 0.5s;
+  background-color: none;
+  
+}
+.cdeliver.open-cdeliver{
+  max-height: 35vh; 
+}
+.main2 .cdeliver input:focus{
+  border-color: #3b5998;
+  box-shadow: 0 0 10px rgba(59, 89, 152, 0.5);
+}
+.main2 .cdeliver input{
+  font-size: 20px;
+  padding: 5px 5px 5px 10px;
+}
+.main2 .cdeliver .contactAdd input:nth-child(1){
+  width: 100%;
+  font-size: 20px;
+  padding: 5px 5px 5px 10px;
+  height: 3.5rem;
+}
+.main2 .cdeliver .contactAdd input{
+  width: 49.56%;
+  height: 3.5rem;
+  font-size: 20px;
+
+  margin-top: 15px;
+}
+.main2 .cdeliver .contactAdd{
+  padding: 2px;
+
+  height: 35vh;
+
+
+}
+.main2 .ccdeliver{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+
+}
+.main2 .ccdeliver .contactAdds input:nth-child(1){
+  width: 95%;
+  padding: 5px 5px 5px 10px;
+  height: 3.5rem;
+  font-size: 20px;
+}
+.main2 .ccdeliver .contactAdds input:focus{
+  border-color: #3b5998;
+  box-shadow: 0 0 10px rgba(59, 89, 152, 0.5);
+}
+.main2 .ccdeliver .contactAdds input{
+  
+  padding: 5px 5px 5px 10px;
+  font-size: 20px;
+
+}
+.main2 .ccdeliver .contactAdds input{
+  width: 49.59%;
+  height: 3.5rem;
+
+  margin-top: 15px;
+}
+.main2 .ccdeliver .contactAdds{
+  padding: 2px;
+
+  height: 35vh;
+
+}
+.ccdeliver{
+  position: block;
+  max-height: 0px;  
+  overflow: hidden;
+  transition: max-height 0.5s;
+  background-color: none;
+}
+.ccdeliver.open-ccdeliver{
+  max-height: 35vh; 
+}
+
+
+.main2 .endbutton{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+
+  gap: 10px;
+}
+
+.main2 .endbutton button:nth-child(1){
+ padding: 10px;
+ cursor: pointer;
+ border-radius: 8px;
+ font-size: 30px;
+ font-weight: bold;
+
+ background-color: rgb(255, 0, 0);
+ color: white;
+}
+.main2 .endbutton button:nth-child(2){
+ padding: 10px;
+ cursor: pointer;
+ border-radius: 8px;
+ font-size: 30px;
+ font-weight: bold;
+
+ background-color: rgb(133, 214, 113);
+}
+.container{
+  position: relative;
+  transition: 0.5s;
+}
+
+.container#blur.active{
+  filter: blur(7px);
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+
+}

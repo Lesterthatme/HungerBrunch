@@ -1,0 +1,1754 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bigshot+One&family=Poppins&display=swap");
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background: whitesmoke;
+  height: 100vh;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  height: 145px;
+}
+
+.logos {
+  display: flex;
+  flex-direction: row;
+}
+.logos .logo-2 {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+.logos .logo-2 h1 {
+  font-family: "Bigshot One", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(1rem, 5vw, 10rem);
+  color: rgb(242, 204, 29);
+  text-shadow: 2px 2px 4px rgb(158, 154, 134);
+  transition: 0.3s;
+}
+.logos .logo-2 h1:hover {
+  color: black;
+}
+
+.order-tab {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 40px;
+
+  width: 320px;
+  height: 80px;
+  margin: 39px 17px 30px 30px;
+  padding: 2px 0px 0px 0px;
+
+  background-color: green;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.order-tab:hover {
+  box-shadow: 0px 0px 4px 5px rgba(113, 231, 71, 0.3);
+}
+.order-tab .order-tab1 {
+  padding: 10px 12px 10px 26px;
+}
+.order-tab .order-tab2 {
+  padding: 0px;
+}
+.order-tab .order-tab2 button {
+  border: none;
+  font-weight: 500;
+}
+.fa-solid.fa-utensils {
+  color: silver;
+}
+.order-tab .order-tab2 button {
+  width: 100px;
+  font-size: 40px;
+  cursor: pointer;
+  background-color: green;
+  color: white;
+  margin: 4px;
+}
+.order-tab2 input {
+  width: 80px;
+  height: 40px;
+  font-size: 40px;
+  border: none;
+  padding: 5px 0px 2px 5px;
+  background-color: green;
+  color: rgb(255, 251, 0);
+}
+.order-tab .order-tab2 button:hover {
+  color: #8edc8e;
+}
+/* <!-- -----------Navigation--------- --> */
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: green; */
+  margin-right: 15px;
+  transition: all 1s;
+}
+
+.navigation-section1 {
+  font-size: 45px;
+  color: forestgreen;
+  margin-left: 20px;
+}
+
+.navigation-section2 ul li {
+  text-decoration: none;
+  list-style: none;
+  display: inline-block;
+  margin: 0px 0px 0px 10px;
+
+  border: 2px solid black;
+  border-radius: 18px;
+  padding: 10px;
+  cursor: pointer;
+}
+.navigation-section2 ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 22px;
+}
+.navigation-section2 ul li:hover {
+  background-color: rgb(139, 240, 139);
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+.navigation-section2 ul li a:hover {
+  background-color: rgb(139, 240, 139);
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.navigation2 {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.fist-li {
+  background-color: white;
+  border-radius: 10px;
+  width: 420px;
+  border: 2px solid black;
+}
+.fist-li .fa-solid.fa-magnifying-glass {
+  padding: 0px 5px;
+  color: black;
+  font-size: 25px;
+}
+.fist-li input {
+  border: none;
+  padding: 0px 0px 0px 10px;
+  outline: none;
+}
+
+.fist-li input::-ms-clear {
+  display: none;
+}
+.fist-li input::-webkit-search-cancel-button {
+  display: none;
+}
+.fist-li input::-webkit-clear-button {
+  display: none;
+}
+
+.navigation2 .navigation-section2 {
+  width: 100%;
+  height: 20px;
+}
+.navigation2 .navigation2-section2 li {
+  font-size: 20px;
+  transition: all 0.7s;
+  padding: 5px;
+  height: 60px;
+}
+.navigation2 .navigation2-section2 li:nth-child(2) {
+  border-radius: 50%;
+
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+.navigation2 .navigation2-section2 li:nth-child(3) {
+  border-radius: 50%;
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+.navigation2 .navigation2-section2 li:nth-child(4) {
+  border-radius: 50%;
+  width: 53px;
+  font-size: 35px;
+  padding: 0px 0px 10px 4px;
+}
+.navigation2 .navigation2-section2 li:nth-child(5) {
+  border-radius: 50%;
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+.navigation2 .navigation2-section2 li:nth-child(2):hover {
+  color: orange;
+  background-image: url("../Images/other/hot.gif");
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 5px;
+  border-radius: 50%;
+  transform: scale(1.2);
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+.navigation2 .navigation2-section2 li:nth-child(3):hover {
+  color: orange;
+  background-image: url("../Images/other/hot.gif");
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 5px;
+  border-radius: 50%;
+  transform: scale(1.2);
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+.navigation2 .navigation2-section2 li:nth-child(4):hover {
+  color: orange;
+  background-image: url("../Images/other/hot.gif");
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 5px;
+  border-radius: 50%;
+  transform: scale(1.2);
+  width: 53px;
+  font-size: 35px;
+  padding: 0px 0px 10px 4px;
+}
+.navigation2 .navigation2-section2 li:nth-child(5):hover {
+  color: orange;
+  background-image: url("../Images/other/hot.gif");
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 5px;
+  border-radius: 50%;
+  transform: scale(1.2);
+  width: 50px;
+  font-size: 35px;
+  padding: 0px 0px 10px 8px;
+}
+
+.navigation2-section1 ul li {
+  list-style: none;
+  display: inline-block;
+  cursor: pointer;
+
+  border-left: 6px inset rgb(86, 224, 68);
+  padding: 13px;
+
+  margin: 5px 0px 0px 1px;
+}
+.navigation2-section1 ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 26px;
+}
+
+.navigation2-section2 ul li {
+  cursor: pointer;
+  list-style: none;
+  display: inline-block;
+  margin: 10px 0px 0px 20px;
+  font-size: 25px;
+}
+
+.navigation2-section2 ul li input {
+  width: 350px;
+  height: 3rem;
+  font-size: 25px;
+  border-radius: 8px;
+  padding: 0px 0px 0px 5px;
+}
+
+#padding-content {
+  padding: 0px 15px 0px;
+  width: 100%;
+}
+
+/* <!-- -----------body--------- --> */
+#body-main {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 3px 15px;
+}
+
+.body-section1 {
+  width: 72%;
+  height: 700px;
+  overflow: auto;
+  flex-wrap: wrap;
+}
+
+.boxproperty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 5px 15px 0px 0px;
+}
+.Menu {
+  position: relative;
+  transition: all 1.1s;
+}
+
+.Menu:hover {
+  transform: scale(1.02);
+}
+
+/* ---------piza--------- */
+.body-section1::-webkit-scrollbar {
+  display: none;
+}
+.body-section1 .boxproperty {
+  justify-content: space-around;
+}
+.boxproperty .Pizzabox1 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox1::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox1 .Pizzabox1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/Pizza1.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox1 .Pizzabox1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox1 .Pizzabox1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Pizzabox1 .Pizzabox1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Pizzabox1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox2 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox2::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox2 .Pizzabox2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/pizza2.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox2 .Pizzabox2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox2 .Pizzabox2-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Pizzabox2 .Pizzabox2-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Pizzabox2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox3 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox3::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox3 .Pizzabox3-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/pizza3.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox3 .Pizzabox3-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox3 .Pizzabox3-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Pizzabox3 .Pizzabox3-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Pizzabox3-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox4 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox4::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox4 .Pizzabox4-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/pizza4.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox4 .Pizzabox4-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox4 .Pizzabox4-description h2 {
+  font-size: clamp(1.3rem, 1.75vw, 4rem);
+}
+.Pizzabox4 .Pizzabox4-description h3 {
+  font-size: clamp(1rem, 2.2vw, 4rem);
+}
+.Pizzabox4-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox5 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox5::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox5 .Pizzabox5-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/pizza5.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox5 .Pizzabox5-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox5 .Pizzabox5-description h2 {
+  font-size: clamp(1.1rem, 1.56vw, 4rem);
+}
+.Pizzabox5 .Pizzabox5-description h3 {
+  font-size: clamp(1rem, 2.6vw, 4rem);
+}
+.Pizzabox5-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox6 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Pizzabox6::-webkit-scrollbar {
+  display: none;
+}
+.Pizzabox6 .Pizzabox6-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Pizza/pizza6.png");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Pizzabox6 .Pizzabox6-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Pizzabox6 .Pizzabox6-description h2 {
+  font-size: clamp(1.3rem, 1.61vw, 4rem);
+}
+.Pizzabox6 .Pizzabox6-description h3 {
+  font-size: clamp(1rem, 2.4vw, 4rem);
+}
+.Pizzabox6-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Pizzabox7 {
+  background-color: rgb(2, 45, 82);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Pizzabox8 {
+  background-color: rgb(3, 137, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Pizzabox9 {
+  background-color: rgb(99, 17, 3);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-chicken1 {
+  background-color: rgb(224, 224, 224);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Otherdishes-chicken1::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-chicken1 .Otherdishes-chicken1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Chicken/chickenplain.avif");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-chicken1 .Otherdishes-chicken1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-chicken1 .Otherdishes-chicken1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Otherdishes-chicken1 .Otherdishes-chicken1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Otherdishes-chicken1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-chicken2 {
+  background-color: rgb(224, 224, 224);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Otherdishes-chicken2::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-chicken2 .Otherdishes-chicken2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Chicken/crispychicken.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-chicken2 .Otherdishes-chicken2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-chicken2 .Otherdishes-chicken2-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Otherdishes-chicken2 .Otherdishes-chicken2-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Otherdishes-chicken2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-chicken3 {
+  background-color: rgb(235, 152, 138);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-chicken4 {
+  background-color: rgb(235, 152, 138);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-chicken5 {
+  background-color: rgb(235, 152, 138);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-chicken6 {
+  background-color: rgb(235, 152, 138);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-Fries1 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Otherdishes-Fries1::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-Fries1 .Otherdishes-Fries1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Fries/PlainFries.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-Fries1 .Otherdishes-Fries1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-Fries1 .Otherdishes-Fries1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Otherdishes-Fries1 .Otherdishes-Fries1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Otherdishes-Fries1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-Fries2 {
+  background-color: rgb(76, 0, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Otherdishes-Fries2::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-Fries2 .Otherdishes-Fries2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Fries/Fries2.avif");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-Fries2 .Otherdishes-Fries2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-Fries2 .Otherdishes-Fries2-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Otherdishes-Fries2 .Otherdishes-Fries2-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Otherdishes-Fries2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-Fries3 {
+  background-color: rgb(76, 0, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-Fries4 {
+  background-color: rgb(76, 0, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-Fries5 {
+  background-color: rgb(76, 0, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-Fries6 {
+  background-color: rgb(76, 0, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+
+.boxproperty .Otherdishes-Pasta1 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Otherdishes-Pasta1::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-Pasta1 .Otherdishes-Pasta1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Pasta/Carbonara.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-Pasta1 .Otherdishes-Pasta1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-Pasta1 .Otherdishes-Pasta1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Otherdishes-Pasta1 .Otherdishes-Pasta1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Otherdishes-Pasta1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-Pasta2 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  /* margin-top: 23px; */
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Otherdishes-Pasta2::-webkit-scrollbar {
+  display: none;
+}
+.Otherdishes-Pasta2 .Otherdishes-Pasta2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Other_Dishes/Pasta/Spaghetti.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Otherdishes-Pasta2 .Otherdishes-Pasta2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Otherdishes-Pasta2 .Otherdishes-Pasta2-description h2 {
+  font-size: clamp(1.3rem, 2vw, 4rem);
+}
+.Otherdishes-Pasta2 .Otherdishes-Pasta2-description h3 {
+  font-size: clamp(1rem, 1.9vw, 4rem);
+}
+.Otherdishes-Pasta2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Otherdishes-Pasta3 {
+  background-color: rgb(255, 0, 106);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  margin-top: 23px;
+  display: none;
+}
+.boxproperty .Otherdishes-Pasta4 {
+  background-color: rgb(255, 0, 106);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+.boxproperty .Otherdishes-Pasta5 {
+  background-color: rgb(255, 0, 106);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+.boxproperty .Otherdishes-Pasta6 {
+  background-color: rgb(255, 0, 106);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  display: none;
+}
+.boxproperty .Drinksbox1 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox1::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox1 .Drinksbox1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/Cokes.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 45%;
+  display: flex;
+}
+.Drinksbox1 .Drinksbox1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox1 .Drinksbox1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox1 .Drinksbox1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Drinksbox2 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox2::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox2 .Drinksbox2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/CokeFloat.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 38%;
+  display: flex;
+}
+.Drinksbox2 .Drinksbox2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox2 .Drinksbox2-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox2 .Drinksbox2-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Drinksbox3 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox3::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox3 .Drinksbox3-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/OrangeJuice.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 65%;
+  display: flex;
+}
+.Drinksbox3 .Drinksbox3-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox3 .Drinksbox3-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox3 .Drinksbox3-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox3-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Drinksbox4 {
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox4::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox4 .Drinksbox4-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/Waters.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 75%;
+  display: flex;
+}
+.Drinksbox4 .Drinksbox4-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox4 .Drinksbox4-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox4 .Drinksbox4-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox4-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Drinksbox5 {
+  background-color: rgb(0, 174, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox5::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox5 .Drinksbox5-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/icetea.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 75%;
+  display: flex;
+}
+.Drinksbox5 .Drinksbox5-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox5 .Drinksbox5-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox5 .Drinksbox5-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox5-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Drinksbox6 {
+  background-color: rgb(0, 174, 255);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+  background-color: rgb(224, 224, 224);
+}
+.Drinksbox6::-webkit-scrollbar {
+  display: none;
+}
+.Drinksbox6 .Drinksbox6-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Drinks/coffee.jpg");
+  background-position: center -120px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+}
+.Drinksbox6 .Drinksbox6-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Drinksbox6 .Drinksbox6-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Drinksbox6 .Drinksbox6-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Drinksbox6-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+/* ---------Addons--------- */
+.boxproperty .Addonsbox1 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox1::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox1 .Addonsbox1-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/Mashedpotato.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: repeat;
+}
+.Addonsbox1 .Addonsbox1-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox1 .Addonsbox1-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Addonsbox1 .Addonsbox1-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Addonsbox1-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Addonsbox2 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox2::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox2 .Addonsbox2-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/MushroomSoup.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+.Addonsbox2 .Addonsbox2-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox2 .Addonsbox2-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Addonsbox2 .Addonsbox2-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Addonsbox2-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Addonsbox3 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox3::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox3 .Addonsbox3-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/Salad.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+.Addonsbox3 .Addonsbox3-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox3 .Addonsbox3-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Addonsbox3 .Addonsbox3-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Addonsbox3-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Addonsbox4 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox4::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox4 .Addonsbox4-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/Rice.avif");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Addonsbox4 .Addonsbox4-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox4 .Addonsbox4-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Addonsbox4 .Addonsbox4-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Addonsbox4-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Addonsbox5 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox5::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox5 .Addonsbox5-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/bacon.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Addonsbox5 .Addonsbox5-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox5 .Addonsbox5-description h2 {
+  font-size: clamp(1.3rem, 1.85vw, 4rem);
+}
+.Addonsbox5 .Addonsbox5-description h3 {
+  font-size: clamp(1rem, 2.1vw, 4rem);
+}
+.Addonsbox5-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+.boxproperty .Addonsbox6 {
+  background-color: rgb(0, 255, 149);
+  width: 32%;
+  height: 35vh;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: auto;
+  min-width: 200px;
+  background-color: rgb(224, 224, 224);
+  box-shadow: 0px 0px 10px rgb(241, 144, 144);
+}
+.Addonsbox6::-webkit-scrollbar {
+  display: none;
+}
+.Addonsbox6 .Addonsbox6-picture {
+  flex-wrap: wrap;
+  background-color: #ccad56;
+  height: 60%;
+  width: 100%;
+  background-image: url("../Images/Addons/corn.jpg");
+  background-size: cover;
+  background-position: 0px;
+  background-repeat: no-repeat;
+}
+.Addonsbox6 .Addonsbox6-description {
+  height: 109px;
+  width: 100%;
+  padding: 10px 2px 7px 10px;
+}
+.Addonsbox6 .Addonsbox6-description h2 {
+  font-size: clamp(1.3rem, 2.1vw, 4rem);
+}
+.Addonsbox6 .Addonsbox6-description h3 {
+  font-size: clamp(1rem, 2vw, 4rem);
+}
+.Addonsbox6-description p {
+  padding-top: 10px;
+  font-size: clamp(0.7rem, 1vw, 4rem);
+}
+
+/* eto yung design sa navigation na may green pag napindot */
+
+.tab-links {
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+
+.tab-links::after {
+  content: "";
+  width: 0;
+  height: 65px;
+  background: #047e04;
+  left: 0;
+  bottom: 0px;
+  position: absolute;
+  transition: 0.2s;
+  opacity: 0.5;
+}
+
+.tab-links.active-link::after {
+  width: 106.5%;
+}
+
+/* end ng  eto yung design sa navigation na may green pag napindot */
+/* script of section 1 */
+.tab-contents {
+  display: none;
+  /* none talga to */
+}
+
+.tab-contents.active-tab {
+  display: block;
+}
+
+/* end of script of section 1 */
+.hiddens {
+  display: none;
+}
+
+.body-section2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto;
+
+  width: 27.5%;
+  min-width: 24%;
+  margin-left: 2px;
+  flex-wrap: wrap;
+  
+}
+.body-section2-upper button {
+  width: 100%;
+  height: 60px;
+  margin: 5px 0px 3px 0px;
+  background-color: green;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.body-section2-upper a {
+  width: 100%;
+  background-color: green;
+  height: 58px;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.body-section2-upper-preview {
+  margin-top: 1px;
+
+  height: 25vh;
+  width: 100%;
+
+  border-radius: 8px;
+
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.body-section2-upper-preview .picture_na_pinindot {
+  width: 45%;
+  height: 100%;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  background-color: #ccad56;
+  border-radius: 8px;
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: repeat;
+}
+.body-section2-upper-preview .details_ng_pinindot {
+  width: 55%;
+  border-radius: 8px;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+}
+.nakasaad2_css {
+  font-size: 25px;
+  padding-top: 0px;
+}
+.nakasaad3_css {
+  color: green;
+  font-size: 22px;
+  font-weight: 500;
+  padding-top: 2px;
+}
+.nakasaad4_css {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(0, 221, 255);
+  height: 55px;
+  width: 100%;
+}
+.nakasaad4_css span {
+  padding: 10px 20px 0px;
+  margin-top: 1px;
+}
+.nakasaad4_css span:focus {
+  outline: none;
+}
+.nakasaad4_css span:nth-child(2) {
+  padding: 6px 10px 6px;
+  background-color: green;
+  color: white;
+  border-radius: 7px;
+}
+.nakasaad4_css span:nth-child(2):focus {
+  outline: none;
+}
+.body-section2-upper-preview .submit-btn {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+.body-section2-upper-preview .submit-btn button {
+  width: 50%;
+  height: 42px;
+  margin-top: 9px;
+}
+
+.body-section2-bottom {
+  height: 300px;
+  overflow: auto;
+
+  margin-top: 5px;
+}
+th {
+  font-size: 20px;
+  padding: 2px;
+}
+td {
+  font-size: 19px;
+}
+td button {
+  margin: 4px;
+  font-size: 25px;
+  border: none;
+  cursor: pointer;
+}
+.pinipindot-na-action {
+  display: flex;
+}
+.body-section2-bottom::-webkit-scrollbar {
+  display: none;
+}
+.noplaceorder {
+  width: 100%;
+  font-size: 20px;
+  padding: 3px;
+  background-color: rgb(255, 0, 0);
+  color: white;
+}
+
+button .fa-solid.fa-trash {
+  color: silver;
+}
+button .fa-solid.fa-trash:hover {
+  color: red;
+}
+button a .fa-regular.fa-pen-to-square {
+  color: lightblue;
+}
+button a .fa-regular.fa-pen-to-square:hover {
+  color: rgb(0, 178, 237);
+}
+
+.final-button {
+  background-color: #8edc8e;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  margin: 4px;
+  padding: 0px 0px 0px 10px;
+  border-radius: 8px;
+}
+.final-button .magkasama {
+  font-size: 42px;
+  width: 60%;
+
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+.final-button .magkasama label {
+  padding: 0px 2px 0px 0px;
+}
+.final-button .magkasama input {
+  font-size: 27px;
+  width: 56%;
+  padding: 6px 5px 0px 10px;
+  height: 54px;
+
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+.final-button form button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+  background-color: #8edc8e;
+  font-size: 27px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  width: 100%;
+  height: 54px;
+}
+
+.final-button form button a {
+  background-color: #047e04;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+
+  width: 100%;
+  height: 54px;
+
+  border-radius: 8px;
+  padding: 8px 15px;
+
+  font-size: 20px;
+  box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.3);
+
+  margin-right: 10px;
+
+  color: white;
+}
+.final-button form button a:hover {
+  background-color: #047e04;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+
+  width: 100%;
+  height: 54px;
+
+  border-radius: 8px;
+  padding: 8px 15px;
+
+  font-size: 20px;
+
+  margin-right: 10px;
+  box-shadow: 0px 0px 5px 2px rgba(234, 255, 5, 0.3);
+  color: rgb(221, 255, 0);
+}
+
+.body-section2-upper.pangcreateorder {
+  display: flex;
+  gap: 3px;
+}

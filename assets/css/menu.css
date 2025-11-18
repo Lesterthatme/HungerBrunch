@@ -1,0 +1,184 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"); */
+@import url("https://fonts.googleapis.com/css2?family=Bigshot+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+@import url("../fonts/hotpizza.ttf");
+/* @import url("../fonts/bigshotOne-Regular.ttf"); */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --green: #27ae60;
+  --red: #e74c3c;
+  --black: #111829;
+  --light-color: #e2ebb7;
+  --yellow: rgb(242, 204, 29);
+  --light-yellow: rgb(243, 217, 99);
+  --box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.3);
+  --border: 0.2rem solid var(--black);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  outline: none;
+  border: none;
+  text-transform: capitalize;
+  transition: all 0.2s linear;
+}
+
+*::-webkit-scrollbar {
+  height: 8px;
+  width: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--yellow);
+}
+
+html {
+  font-family: "Poppins", serif;
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-padding-top: 5.5rem;
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 7rem 9%;
+}
+
+section:nth-child(odd) {
+  background-color: #fff;
+}
+
+.products .title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 5rem;
+  font-size: 7rem;
+  color: var(--black);
+}
+
+.products .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 44rem);
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem 2.5rem;
+}
+
+.products .box-container .box {
+  box-shadow: var(--box-shadow);
+  border-radius: 15px;
+  padding: 2.5rem;
+  position: relative;
+}
+
+.products .box-container .box img {
+  height: 35rem;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 1.8rem;
+}
+
+.products .box-container .box .cat {
+  font-size: 3.8rem;
+  color: var(--black);
+}
+
+.products .box-container .box .cat:hover {
+  color: var(--black);
+  text-decoration: underline;
+}
+
+.products .box-container .box .name {
+  font-size: 4rem;
+  color: var(--black);
+  margin: 2rem 0;
+}
+
+.products .box-container .box .flex {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin-top: 1rem;
+}
+
+.products .box-container .box .flex .price {
+  font-size: 3.5rem;
+  color: var(--black);
+}
+
+.products .box-container .box .flex .price span {
+  margin: auto;
+  color: var(--black);
+  font-size: 2.8rem;
+}
+
+.products .box-container .box .flex .qty {
+  width: 8rem;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 2px solid rgb(242, 204, 29);
+  box-shadow: var(--box-shadow);
+  margin: 0 0 33px 52%;
+  font-size: 2.8rem;
+  color: var(--black);
+}
+
+.products .more-btn a {
+  margin-top: 3rem;
+}
+
+.products .box-container .box .add-to-cart {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: rgb(242, 204, 29);
+  color: white;
+  font-size: 3rem;
+  font-weight: 600;
+  padding: 1.5rem 3.5rem;
+  border-radius: 0.5 rem;
+  cursor: pointer;
+  motion-path: 1rem;
+  height: 70px;
+}
+
+.products .box-container .box .add-to-cart:hover,
+.option-add-to-cart:hover,
+.delete-add-to-cart:hover {
+  background-color: var(--black);
+}
+
+.cat-selector .cat {
+  background-color: var(--yellow);
+  color: white;
+  text-decoration: none;
+  font-size: 3rem;
+  border: #111829;
+  border-radius: 10px;
+  margin: 30px 20px;
+  padding: 10px;
+}
+
+.cat-selector .cat:hover {
+  background-color: var(--black);
+}
+
+.cat-selector {
+  margin-bottom: 5rem;
+}
+
+@media (max-width: 768px) {
+  .cat-selector .cat {
+    font-size: 0.5rem;
+    display: inline-block;
+  }
+}

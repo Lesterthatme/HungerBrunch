@@ -1,0 +1,57 @@
+:root {
+  --blue: #2980b9;
+  --green: #29b941;
+  --red: tomato;
+  --orange: orange;
+  --black: #333;
+  --white: #fff;
+  --yellow: rgb(242, 204, 29);
+
+  --bg-color: #eee;
+  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  --border: 0.1rem solid #999;
+}
+
+.p-header {
+  background-color: var(--green);
+  position: fixed;
+  z-index: 1000;
+  margin: 0 0 100px 360px;
+  width: 81vw;
+  height: 90px;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.p-header .navbar a {
+  font-size: 3rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  color: var(--white);
+}
+
+.p-header .navbar a:hover {
+  text-decoration: underline 2px yellow;
+}
+
+.p-header .go-back {
+  background-color: var(--red);
+  margin-left: 10px;
+  margin-right: 20px;
+  color: var(--white);
+  font-size: 2.5rem;
+  border-radius: 2px;
+  padding: 1rem 1rem;
+  text-transform: none;
+}
+
+.p-header .go-back:hover {
+  background-color: var(--black);
+  color: var(--white);
+  text-decoration: none;
+}

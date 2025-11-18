@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bigshot+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --blue: #2980b9;
+  --green: #29b941;
+  --red: tomato;
+  --orange: orange;
+  --black: #333;
+  --white: #fff;
+  --bg-color: #eee;
+  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  --border: 0.1rem solid #999;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1800px;
+  margin: 50px 0 0 400px;
+}
+
+section {
+  padding: 2rem;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+  color: var(--black);
+  font-size: 6rem;
+  width: 1390px;
+  padding: 1rem;
+  border-style: groove;
+  margin-top: 3rem;
+  margin-left: 60px;
+}
+
+.products .cat-selector .cat {
+  background-color: var(--orange);
+  color: white;
+  text-decoration: none;
+  font-size: 2.5rem;
+  border: #111829;
+  border-radius: 10px;
+  margin: 25px 15px;
+  padding: 10px 15px;
+}
+
+.products .cat-selector .cat:hover {
+  background-color: var(--black);
+}
+
+.products .cat-selector {
+  margin-top: 3.5rem;
+  margin-bottom: 3.5rem;
+  margin-left: 70px;
+}
+
+.products .box-container .empty {
+  margin-bottom: 2rem;
+  text-align: center;
+  background-color: var(--bg-color);
+  color: var(--black);
+  font-size: 3rem;
+  padding: 1.5rem;
+  width: 1450px;
+  margin-left: -60px;
+}
+
+.products .box-container {
+  margin-left: 120px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 43rem);
+  gap: 1.5rem;
+}
+
+.products .box-container .box {
+  text-align: center;
+  padding: 2rem;
+  box-sizing: var(--border);
+  border: var(--border);
+  border-radius: 0.5rem;
+  transition: transform 0.2s linear;
+}
+
+.products .box-container .box:hover {
+  -ms-transform: scale(1.05);
+  -webkit-transform: scale(1.05);
+  transform: scale(1.05);
+}
+
+.products .box-container .box img {
+  height: 30rem;
+  width: 30rem;
+}
+
+.products .box-container .box h3 {
+  margin: 1rem 0;
+  font-size: 3rem;
+  color: var(--black);
+}
+
+.products .box-container .box .price {
+  margin: 1rem 0;
+  font-size: 3rem;
+  color: var(--black);
+}

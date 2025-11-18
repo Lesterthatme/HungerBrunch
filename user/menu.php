@@ -1,0 +1,137 @@
+<?php
+
+include '../components/dbcon.php';
+
+if (isset($_SESSION['user_ID'])) {
+   $user_ID = $_SESSION['user_ID'];
+} else {
+   $user_ID = '';
+};
+
+include '../components/add-to-cart.php';
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>menu</title>
+
+   <style>
+
+   </style>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+
+<body>
+
+   <header>
+      <a href="user_page.php" class="logo"> <img src="../assets/images/pizza-logo.png" alt="">
+         <b>Hunger's Brunch</b></a>
+      <nav class="navbar">
+         <a href="user_page.php">home</a>
+         <a class="active" href="menu.php">menu</a>
+         <a href="about.php">about us</a>
+         <a href="help.php">help</a>
+      </nav>
+
+      <div class="icons">
+         <i class="fas fa-bars" id="menu-bars"></i>
+         <i class="fas fa-search" id="search-icon"></i>
+         <a href="cart.php" class="fas fa-shopping-cart"></a>
+         <a href="profile.php" class="fas fa-user-circle"></a>
+      </div>
+
+   </header>
+   <!-- menu section starts  -->
+
+   <form action="search.php" method="post" id="search-form">
+      <input type="search" placeholder="search here" name="search-box" id="search-box" />
+      <label for="search-box" class="fas fa-search"></label>
+      <i class="fas fa-times" id="close"></i>
+   </form>
+
+   <section class="products" style="background-color: #fff;">
+
+      <h1 class="title" style="padding-top: 7rem;">our menu</h1>
+
+      <div class="cat-selector">
+         <a href="menu.php" class="cat">All Products</a>
+         <a href="category.php?category=Pizza" class="cat">Pizza</a>
+         <a href="category.php?category=Other Dishes" class="cat">Other Dishes</a>
+         <a href="category.php?category=Add-Ons" class="cat">Add-Ons</a>
+         <a href="category.php?category=Drinks" class="cat">Drinks</a>
+      </div>
+
+      <div class="box-container">
+
+         <?php
+
+         $query = "SELECT * FROM products";
+         $select_products = mysqli_query($conn, $query);
+
+         if (mysqli_num_rows($select_products) > 0) {
+            while ($fetch_product = mysqli_fetch_assoc($select_products)) {
+         ?>
+               <form action="../components/add-to-cart.php" method="post">
+                  <div class="box">
+
+                     <img src="../dashboard/inventory/uploaded_img/<?= $fetch_product['image']; ?>" alt="">
+                     <h3 class="name"><?= $fetch_product['name']; ?></h3>
+                     <input type="hidden" name="product_ID" value="<?= $fetch_product['product_ID']; ?>">
+                     <input type="hidden" name="name" value="<?= $fetch_product['name']; ?>">
+                     <input type="hidden" name="category" value="<?= $fetch_product['category']; ?>">
+                     <input type="hidden" name="price" value="<?= $fetch_product['price']; ?>">
+                     <input type="hidden" name="image" value="<?= $fetch_product['image']; ?>">
+                     <a href="category.php?category=<?= $fetch_product['category']; ?>" class="cat"><?= $fetch_product['category']; ?></a>
+
+                     <div class="flex">
+                        <div class="price">₱<?= $fetch_product['price']; ?></div>
+                        <input type="number" name="qty" class="qty" min="1" max="99" value="1" onkeypress="if(this.value.length == 0) return false;" />
+                     </div>
+
+                     <input type="submit" class="add-to-cart" name="add-to-cart" value="add to cart">
+                  </div>
+
+               </form>
+         <?php
+            }
+         } else {
+            echo '<p class="empty">no products added yet!</p>';
+         }
+         ?>
+
+      </div>
+
+   </section>
+
+   <!-- menu section ends -->
+
+   <!-- footer section starts  -->
+   <?php include '../components/footer.php'; ?>
+   <!-- footer section ends -->
+
+
+   <!-- custom js file link  -->
+   <script src="../assets/js/script.js"></script>
+   <script>
+      let subMenu = document.getElementById("subMenu");
+
+      function toggleMenu() {
+         subMenu.classList.toggle("open-menu");
+      }
+   </script>
+
+</body>
+
+</html>

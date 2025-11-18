@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bigshot+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --blue: #2980b9;
+  --green: #29b941;
+  --red: tomato;
+  --orange: orange;
+  --black: #333;
+  --white: #fff;
+  --bg-color: #eee;
+  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  --border: 0.1rem solid #999;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1800px;
+  margin: 30px 0 0 250px;
+}
+
+section {
+  padding: 2rem;
+}
+
+.heading {
+  text-align: center;
+  font-size: 6rem;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 2rem;
+  width: 1000px;
+  margin-left: 115px;
+  color: var(--white);
+  border-style: groove;
+  padding: 1rem;
+}
+
+.placed-orders {
+  margin-right: 0;
+}
+
+.placed-orders .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 43rem);
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: flex-start;
+  margin-left: 140px;
+}
+
+.placed-orders .box-container .box {
+  background-color: var(--white);
+  border-radius: 0.5rem;
+  box-shadow: var(--box-shadow);
+  border: var(--border);
+  padding: 2rem;
+  padding-top: 1rem;
+}
+
+.placed-orders .box-container .box p {
+  padding: 0.5rem 0;
+  line-height: 1.5;
+  font-size: 1.8rem;
+  color: var(--black);
+  font-weight: 600;
+}
+
+.placed-orders .box-container .box p span {
+  color: var(--main-color);
+  font-weight: normal;
+}
